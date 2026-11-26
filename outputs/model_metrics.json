@@ -1,0 +1,14 @@
+{
+    "CPU_Utilization (%)": {
+        "MAE": 16.3282,
+        "RMSE": 19.7917,
+        "R2": 0.2552,
+        "Baseline_MAE": 19.9259
+    },
+    "Memory_Consumption (MB)": {
+        "MAE": 1834.687,
+        "RMSE": 2140.3328,
+        "R2": -0.0486,
+        "Baseline_MAE": 1799.6749
+    }
+}
